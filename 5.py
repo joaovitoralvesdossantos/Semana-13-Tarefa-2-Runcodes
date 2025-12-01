@@ -1,3 +1,10 @@
+# Faz a coversão da string para numero
+def converter(valor):
+    try:
+        return float(valor)
+    except ValueError:
+        return valor
+    
 # Verifica se uma lista está ordenada
 def esta_ordenado(lista):
     for i in range(len(lista) - 1):
@@ -13,7 +20,8 @@ def main():
     lista = []
     print(f"Digite os {n} valores:")
     for i in range(n):
-        valor = float(input(f"Digite o {i + 1}º valor: ").strip()) 
+        numero = input(f"Digite o {i + 1}º valor: ").strip()
+        valor = converter(numero) 
         lista.append(valor)
 
     # processamento
